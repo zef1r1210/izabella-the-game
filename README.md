@@ -34,6 +34,6 @@ The original photos are not in this repository, because they show other people. 
 
 ## Credits
 
-- Idea, story, photos and direction: Izabella Zhusupova
-- Code and animation: written with Claude (Anthropic)
+- Idea, life story, photos and direction: Izabella Zhusupova
+- Code, animation, music and most of the script: made with Claude, an AI tool by Anthropic
 - Voice: synthetic
