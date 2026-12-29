@@ -2,7 +2,9 @@
 
 A two-minute pixel film about my life, told as a video game: Bishkek, maths in colour, my first program at 13, Akylman on Issyk-Kul, friends, NASA Space Apps, research, dance.
 
-**Watch:** [izabella-the-game.mp4](izabella-the-game.mp4)
+**Watch in the browser:** https://zef1r1210.github.io/izabella-the-game/
+
+[![Title screen of the film](poster.jpg)](https://zef1r1210.github.io/izabella-the-game/)
 
 ## How it works
 
